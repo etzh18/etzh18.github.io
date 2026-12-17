@@ -1,8 +1,8 @@
 https://etzh18.github.io/home/
 https://etzh18.github.io/research/
-https://etzh18.github.io/nonprofit/
-https://etzh18.github.io/bio/
 https://etzh18.github.io/cv/
+https://etzh18.github.io/bio/
+https://etzh18.github.io/nonprofit/
 https://etzh18.github.io/fifa/map/site/clean-zones-map.html
 https://etzh18.github.io/clean-zones-world-cup-2026.pdf
 https://etzh18.github.io/resume.pdf
